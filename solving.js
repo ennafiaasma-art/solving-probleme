@@ -38,18 +38,20 @@ const prompt=require("prompt-sync")();
 
 
 
-list =[1,2,3,3,3,1,9];
-for(let i=0;i<list.length;i++){
-    for(let j = i+1;j<list.length; j++){
-        if (list[i]==list[j]){
-            
-            list.splice(1,i)
-            
-        }
+// let list =[1,2,3,3,3,1,9];
+// for(let i=0;i<list.length;i++){
+//     console.log( "i :",i);
+//     for(let j = i+1;j<list.length; j++){
+//         console.log("j :",j);
+//         if (list[i]==list[j]){
+//             list.splice(1,)
+//             console.log(j);
+               
+//         }
 
-        }
-    }
-console.log(list);
+//         }
+//     }
+// console.log(list);
 
 
 
@@ -128,6 +130,12 @@ console.log(list);
 // }
 
 // console.log(mot2);
+
+
+
+
+
+
 
 
 
